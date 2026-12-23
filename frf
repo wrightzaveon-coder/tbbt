@@ -116,10 +116,10 @@ getgenv().Library = {
 
     local Themes = {
         Preset = {
-            ["Accent"] = Color3.fromRGB(0, 0, 255),
+            ["Accent"] = Color3.fromRGB(21, 159, 192),
             ["ElementBackground"] = Color3.fromRGB(20, 20, 22),
             ["SectionBackground"] = Color3.fromRGB(15, 16, 18),
-            ["ElementOutline"] = Color3.fromRGB(0, 0, 255),
+            ["ElementOutline"] = Color3.fromRGB(21, 159, 192),
             ["Inline"] = Color3.fromRGB(23, 24, 27),
             ["Other"] = Color3.fromRGB(24, 24, 24),
             ["TabButtons"] = Color3.fromRGB(20, 22, 26),
@@ -687,7 +687,7 @@ getgenv().Library = {
                         ColorSequenceKeypoint.new(0.17, Color3.fromRGB(255, 255, 0)),
                         ColorSequenceKeypoint.new(0.33, Color3.fromRGB(0, 255, 0)),
                         ColorSequenceKeypoint.new(0.5, Color3.fromRGB(0, 255, 255)),
-                        ColorSequenceKeypoint.new(0.67, Color3.fromRGB(0, 0, 255)),
+                        ColorSequenceKeypoint.new(0.67, Color3.fromRGB(21, 159, 192)),
                         ColorSequenceKeypoint.new(0.83, Color3.fromRGB(255, 0, 255)),
                         ColorSequenceKeypoint.new(1, Color3.fromRGB(255, 0, 0))
                     }
